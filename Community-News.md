@@ -8,6 +8,6 @@ Weekly messages of what is happening in the broader Intake-land
 
 [intake-stac](https://github.com/pangeo-data/intake-stac) has started to see development 
 
-[intake-esm](https://intake-esm.readthedocs.io/) continues heavy development and frequent releases, including a large effort to adapt to MPI Grande Ensemble ( https://github.com/NCAR/intake-esm/pull/52 )
+[intake-esm](https://intake-esm.readthedocs.io/) continues heavy development and frequent releases, including a large effort to adapt to MPI Grande Ensemble ( https://github.com/NCAR/intake-esm/pull/52 ) and starting Gridded Meteorological Ensemble Tool ( https://github.com/NCAR/intake-esm/pull/61 )
 
 In Intake itself, the new GUI is merged, and being iterated on with new docs, leading to a new release shortly. The catalog and entry entities also got extra methods for display and editing.
