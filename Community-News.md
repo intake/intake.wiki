@@ -2,7 +2,7 @@ Weekly messages of what is happening in the broader Intake-land
 
 ## Friday May 3 2019
 
-Automated catalog page built from pangeo-datastore : https://pangeo-data.github.io/pangeo-datastore/ (this may be temporary and get moved elsewhere); PRs only pass if the new data gets successfully read by Intake, and the page rebuild automatically upon merge
+Automated catalog page built from pangeo-datastore : https://pangeo-data.github.io/pangeo-datastore/ (this may be temporary and get moved elsewhere); PRs only pass if the new data gets successfully read by Intake, and the page rebuilds automatically upon merge
 
 New binder example for intake-stac : https://mybinder.org/v2/gh/pangeo-data/intake-stac/master?filepath=examples?urlpath=lab
 
