@@ -1,5 +1,13 @@
 Weekly messages of what is happening in the broader Intake-land
 
+## Friday May 10 2019
+
+intake-stac is now listed on the driver plugins page of the Intake docs
+
+GSoC project for interactive visualisation of Xarrays will happen here: https://github.com/intake/xrviz . This will become a panel within the Intake GUI
+
+First attempt at streaming datasets being developed at https://github.com/intake/intake-streamz , based on the [streamz](https://streamz.readthedocs.io/en/latest/) package.
+
 ## Friday May 3 2019
 
 Automated catalog page built from pangeo-datastore : https://pangeo-data.github.io/pangeo-datastore/ (this may be temporary and get moved elsewhere); PRs only pass if the new data gets successfully read by Intake, and the page rebuilds automatically upon merge
