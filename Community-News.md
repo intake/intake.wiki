@@ -8,7 +8,7 @@ intake and intake-xarray will now import much faster, as imports of required lib
 
 A fun attempt at making a general-purpose interactive dataframe visualisation tool based on panel: https://github.com/martindurant/dfviz This may eventually become part of the intake GUI.
 
-An attempt to base the scikit-multiflow streaming machine learning library on the real-time streaming library streamz: https://github.com/scikit-multiflow/scikit-multiflow/pull/113
+An attempt to base the [scikit-multiflow](https://scikit-multiflow.github.io/) streaming machine learning library on the real-time streaming library streamz: https://github.com/scikit-multiflow/scikit-multiflow/pull/113 . Intake is also considering how to incorporate streaming data sources (see below).
 
 ## Friday May 10 2019
 
