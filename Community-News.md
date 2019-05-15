@@ -1,5 +1,15 @@
 Weekly messages of what is happening in the broader Intake-land
 
+## Friday May 19 2019
+
+intake-esm adds support for [CAFE](https://github.com/NCAR/intake-esm/pull/72) and [ERA5](https://github.com/NCAR/intake-esm/pull/68) data collections
+
+intake and intake-xarray will now import much faster, as imports of required libraries are now deferred until they are needed
+
+A fun attempt at making a general-purpose interactive dataframe visualisation tool based on panel: https://github.com/martindurant/dfviz This may eventually become part of the intake GUI.
+
+An attempt to base the scikit-multiflow streaming machine learning library on the real-time streaming library streamz: https://github.com/scikit-multiflow/scikit-multiflow/pull/113
+
 ## Friday May 10 2019
 
 intake-stac is now listed on the driver plugins page of the Intake docs
