@@ -2,7 +2,7 @@ Weekly messages of what is happening in the broader Intake-land
 
 ## Friday May 19 2019
 
-intake-esm adds support for [CAFE](https://github.com/NCAR/intake-esm/pull/72) and [ERA5](https://github.com/NCAR/intake-esm/pull/68) data collections
+intake-esm adds support for [CAFE](https://github.com/NCAR/intake-esm/pull/72), [NCI](https://github.com/NCAR/intake-esm/issues/65) and [ERA5](https://github.com/NCAR/intake-esm/pull/68) data collections
 
 intake and intake-xarray will now import much faster, as imports of required libraries are now deferred until they are needed
 
