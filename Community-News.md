@@ -4,6 +4,8 @@ Weekly messages of what is happening in the broader Intake-land
 
 Intake release 0.5.1
 
+The GSoC student is ready to begin the xarray visualiser project, and has initial thoughts in [this blog](https://hdsingh.github.io/pages/post1.html)
+
 
 ## Friday May 19 2019
 
