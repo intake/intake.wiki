@@ -1,5 +1,10 @@
 Weekly messages of what is happening in the broader Intake-land
 
+## Friday May 26 2019
+
+Intake release 0.5.1
+
+
 ## Friday May 19 2019
 
 intake-esm adds support for [CAFE](https://github.com/NCAR/intake-esm/pull/72), [NCI](https://github.com/NCAR/intake-esm/issues/65) and [ERA5](https://github.com/NCAR/intake-esm/pull/68) data collections
