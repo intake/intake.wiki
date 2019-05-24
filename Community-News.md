@@ -6,6 +6,9 @@ Intake release 0.5.1
 
 The GSoC student is ready to begin the xarray visualiser project, and has initial thoughts in [this blog](https://hdsingh.github.io/pages/post1.html)
 
+Blog article by jsignell at https://github.com/jsignell/intake-blog/tree/master/gui will appear on the Anaconda site soon
+
+Interview with podcast.__init__ coming soon
 
 ## Friday May 19 2019
 
