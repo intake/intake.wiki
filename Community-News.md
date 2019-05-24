@@ -8,7 +8,7 @@ The GSoC student is ready to begin the xarray visualiser project, and has initia
 
 Blog article by jsignell at https://github.com/jsignell/intake-blog/tree/master/gui will appear on the Anaconda site soon
 
-Interview with podcast.__init__ coming soon
+Interview with `podcast.__init__` coming soon
 
 ## Friday May 19 2019
 
