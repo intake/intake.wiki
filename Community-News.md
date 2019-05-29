@@ -1,6 +1,14 @@
 Weekly messages of what is happening in the broader Intake-land
 
-## Friday May 26 2019
+## Friday May 31
+
+intake GUI blog post https://www.anaconda.com/intake-discovering-and-exploring-data-in-a-graphical-interface/
+
+intake-stac first release 0.1 https://github.com/pangeo-data/intake-stac/releases/tag/0.1.0
+
+intake tutorial moves to intake-examples repo https://github.com/intake/intake-examples
+
+## Friday May 24 2019
 
 Intake release 0.5.1
 
@@ -10,7 +18,7 @@ Blog article by jsignell at https://github.com/jsignell/intake-blog/tree/master/
 
 Interview with `podcast.__init__` coming soon
 
-## Friday May 19 2019
+## Friday May 17 2019
 
 intake-esm adds support for [CAFE](https://github.com/NCAR/intake-esm/pull/72), [NCI](https://github.com/NCAR/intake-esm/issues/65) and [ERA5](https://github.com/NCAR/intake-esm/pull/68) data collections
 
