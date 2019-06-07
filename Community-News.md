@@ -1,5 +1,11 @@
 Weekly messages of what is happening in the broader Intake-land
 
+## Friday June 7
+
+New interesting dataset with careful description of the process of making a conda package: https://github.com/michaelaye/p4catalog (discussion at [this issue](https://github.com/intake/intake/issues/368) about improving the docs)
+
+Podcast.`__init__` interview is out: https://www.pythonpodcast.com/intake-data-catalog-episode-213/
+
 ## Friday May 31
 
 intake GUI blog post https://www.anaconda.com/intake-discovering-and-exploring-data-in-a-graphical-interface/
