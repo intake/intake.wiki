@@ -1,5 +1,11 @@
 Weekly messages of what is happening in the broader Intake-land
 
+## Friday June 28
+
+New [upload](https://intake.readthedocs.io/en/latest/api_user.html#intake.upload) functionality in Intake 
+
+New [parameter editor](https://github.com/intake/intake/pull/365) in the Intake GUI
+
 ## Friday June 7
 
 New interesting dataset with careful description of the process of making a conda package: https://github.com/michaelaye/p4catalog (discussion at [this issue](https://github.com/intake/intake/issues/368) about improving the docs)
