@@ -2,6 +2,8 @@ Weekly messages of what is happening in the broader Intake-land
 
 ## Friday June 28
 
+[CESM-LENS](https://github.com/NCAR/intake-esm/issues/94) data coming to intake-esm
+
 [filesystem_spec](https://github.com/intake/filesystem_spec) and [dfviz](https://github.com/intake/dfviz) both moved to the Intake github org. The former is also experimenting with an automatic block-wise cache for all files ( [PR](https://github.com/intake/filesystem_spec/pull/51) )
 
 New [upload](https://intake.readthedocs.io/en/latest/api_user.html#intake.upload) functionality in Intake 
