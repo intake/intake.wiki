@@ -1,5 +1,13 @@
 Weekly messages of what is happening in the broader Intake-land
 
+## Friday July 12
+
+s3fs and gcsfs now depending on [fsspec](https://github.com/intake/filesystem_spec/) on master, but not yet released
+
+PRs for switching to fsspec for [intake](https://github.com/intake/intake/pull/381) and [dask](https://github.com/dask/dask/pull/5064) in progress, and mostly done
+
+First release of [dfviz](https://github.com/intake/dfviz) on conda-forge
+
 ## Friday June 28
 
 Birth of [intake-sroka](https://github.com/intake/intake-sroka) for cloud API services on
