@@ -2,7 +2,7 @@ Weekly messages of what is happening in the broader Intake-land
 
 ## Friday July 19
 
-Dask now uses and depends on fsspec
+Dask now uses and depends on fsspec; push to increase test coverage ([PR](https://github.com/intake/filesystem_spec/pull/71))
 
 Quansight is building Intake support for omnisci and ibis: https://github.com/Quansight/omnisci/issues/48
 
