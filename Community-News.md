@@ -1,5 +1,11 @@
 Weekly messages of what is happening in the broader Intake-land
 
+## Friday July 19
+
+Dask now uses and depends on fsspec
+
+Quansight is building Intake support for omnisci and ibis: https://github.com/Quansight/omnisci/issues/48
+
 ## Friday July 12
 
 s3fs and gcsfs now depending on [fsspec](https://github.com/intake/filesystem_spec/) on master, but not yet released
