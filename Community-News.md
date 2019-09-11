@@ -1,5 +1,9 @@
 Weekly messages of what is happening in the broader Intake-land
 
+## Wednesday September 11
+
+I am back from leave and will be posting more information as it comes
+
 ## Friday July 19
 
 Dask now uses and depends on fsspec; push to increase test coverage ([PR](https://github.com/intake/filesystem_spec/pull/71))
